@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T14:16:04.005549+09:00",
+  "last_updated": "2026-12-07T04:57:49.927000+09:00",
   "_note": "이 파일은 crawl_cafe.py에 의해 6시간마다 자동 갱신됩니다.",
   "posts": [
     {
@@ -46,7 +46,7 @@
       "id": "6",
       "title": "메타모션엑스 출고건",
       "url": "https://cafe.naver.com/f-e/cafes/31248285/articles/7702?boardtype=L&menuid=1&referrerAllArticles=false&page=1",
-      "thumbnail": "https://cafeptthumb-phinf.pstatic.net/MjAyNjExMzBfMjkw/MDAxNzk2MDMyNzM2NTE5.SqufYZ3xoyz5WFGlVsl9VU5wfH2ddJeMLohf8W6arOwg.ZSPr2hvEJxbuuX9_IMV_x8v-Z2OIdwSo4WjAsRhSBhog.JPEG/KakaoTalk_20261130_105833567.jpg?type=w1600",
+      "thumbnail": "",
       "date": "2026-12-06",
       "tags": []
     },
@@ -62,7 +62,7 @@
       "id": "8",
       "title": "신*님 (010-****-3821) 출고건",
       "url": "https://cafe.naver.com/f-e/cafes/31248285/articles/7700?boardtype=L&menuid=1&referrerAllArticles=false&page=1",
-      "thumbnail": "",
+      "thumbnail": "https://cafeptthumb-phinf.pstatic.net/MjAyNjExMzBfMTQx/MDAxNzk2MDMyNjcwMjE2.XJthEv6nZzv3ACtM_d6qLtaLBtTddM6d7u34-ZLiDSEg.GQnf3TKXFthAQdbFsXAAQcXNSki5qZmwtGKxNyGn-dcg.JPEG/KakaoTalk_20261130_173528701.jpg?type=w1600",
       "date": "2026-12-06",
       "tags": []
     },
@@ -110,7 +110,7 @@
       "id": "14",
       "title": "[워크스테이션]경북대 치과대학 출고건",
       "url": "https://cafe.naver.com/f-e/cafes/31248285/articles/7694?boardtype=L&menuid=1&referrerAllArticles=false&page=1",
-      "thumbnail": "",
+      "thumbnail": "https://cafeptthumb-phinf.pstatic.net/MjAyNjExMDlfMTMw/MDAxNzk0MjE4MzY3NTUy.blVKk0tfQmbWbB1NqpadCJWEyTAdc41pFvN4LcMZLhkg.dsQBuT7nnWneBWLcxnjjZf415GdL-ueAzuhe5CMw4bUg.JPEG/KakaoTalk_20261109_111913298_06.jpg?type=w1600",
       "date": "2026-12-06",
       "tags": [
         "워크스테이션"
@@ -120,7 +120,7 @@
       "id": "15",
       "title": "[워크스테이션]큐****스 (010-****-2186) 출고건",
       "url": "https://cafe.naver.com/f-e/cafes/31248285/articles/7693?boardtype=L&menuid=1&referrerAllArticles=false&page=1",
-      "thumbnail": "https://cafeptthumb-phinf.pstatic.net/MjAyNjExMDlfMjcy/MDAxNzk0MjE4MzQxNjc1.x-2ar6Nk3xrG15KuLoLoKsNsb_-e4i8_1f_RuTZT2fgg.-guPyfRu_gh3sCmhBnDE8D2q90IARrRJ2XhjUomFOqYg.JPEG/KakaoTalk_20261109_133001483_01.jpg?type=w1600",
+      "thumbnail": "",
       "date": "2026-12-06",
       "tags": [
         "워크스테이션"
