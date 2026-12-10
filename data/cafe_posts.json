@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T18:41:43.369394+09:00",
+  "last_updated": "2026-12-10T11:15:31.556601+09:00",
   "_note": "이 파일은 crawl_cafe.py에 의해 6시간마다 자동 갱신됩니다.",
   "posts": [
     {
@@ -7,7 +7,7 @@
       "title": "영재컴퓨터 프리미엄 배송 관련",
       "url": "https://cafe.naver.com/f-e/cafes/31248285/articles/51?boardtype=L&menuid=1&referrerAllArticles=false&page=1",
       "thumbnail": "",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "tags": []
     },
     {
@@ -15,7 +15,7 @@
       "title": "댓글수[3]",
       "url": "https://cafe.naver.com/f-e/cafes/31248285/articles/51?boardtype=L&menuid=1&referrerAllArticles=false&page=1&commentFocus=true",
       "thumbnail": "",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "tags": []
     },
     {
@@ -23,7 +23,7 @@
       "title": "[임무 수행]4/8 서버 직접 납품 및 설치",
       "url": "https://cafe.naver.com/f-e/cafes/31248285/articles/7103?boardtype=L&menuid=1&referrerAllArticles=false&page=1",
       "thumbnail": "https://cafeptthumb-phinf.pstatic.net/MjAyNjA0MDhfMjI3/MDAxNzc1NjQyMDk0NDQ1.4fZdD4Eq2ZV9_VsdZYd9UNGgWqfy1ktEvaW8j74iSQkg.eVdglsqPJsaH3MN4LjzJ384liXgCPCgm0HgWek1FDZgg.JPEG/KakaoTalk_20260408_163909667_06.jpg?type=w1600",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "tags": []
     },
     {
@@ -31,7 +31,7 @@
       "title": "배송 받은 컴퓨터가 작동이 잘 안되신다구요?",
       "url": "https://cafe.naver.com/f-e/cafes/31248285/articles/52?boardtype=L&menuid=1&referrerAllArticles=false&page=1",
       "thumbnail": "https://cafeptthumb-phinf.pstatic.net/MjAyNDA3MTZfNDgg/MDAxNzIxMTE4MTE3MjAz.N44ZlGR2E7hbdXRKktDEPhXbOhWvIJXWUWxA5Xr8ZGcg.j_Mb2LPau1R3vTDUKNkoiSsp20yZIR0DaYRnzNwP0-Eg.JPEG/20231120163026_38db3.jpg?type=w1600",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "tags": []
     },
     {
@@ -39,15 +39,15 @@
       "title": "배송, 출고 관련 공지사항",
       "url": "https://cafe.naver.com/f-e/cafes/31248285/articles/2752?boardtype=L&menuid=1&referrerAllArticles=false&page=1",
       "thumbnail": "",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "tags": []
     },
     {
       "id": "6",
       "title": "[조립컴퓨터]엑스퍼스트 (010-****-1586 ) 출고건",
       "url": "https://cafe.naver.com/f-e/cafes/31248285/articles/7720?boardtype=L&menuid=1&referrerAllArticles=false&page=1",
-      "thumbnail": "https://cafeptthumb-phinf.pstatic.net/MjAyNjEyMDhfNjYg/MDAxNzk2NzIzNjkzNTQy.VDHnzw67cWJ1HFFIixdAM08rdTLjrSGFTIxsfuioQNIg.7h6qUsfN2TXdPcBjal4vVoqE4VJ0Sza4Cuj6uf16iOgg.JPEG/KakaoTalk_20261208_184446732.jpg?type=w1600",
-      "date": "2026-12-09",
+      "thumbnail": "",
+      "date": "2026-12-10",
       "tags": []
     },
     {
@@ -55,7 +55,7 @@
       "title": "[조립컴퓨터]스내피커들 (010-****-4932) 출고건",
       "url": "https://cafe.naver.com/f-e/cafes/31248285/articles/7719?boardtype=L&menuid=1&referrerAllArticles=false&page=1",
       "thumbnail": "https://cafeptthumb-phinf.pstatic.net/MjAyNjEyMDhfMjE1/MDAxNzk2NzIzNjU2MDk5.e27pjDpnknXW9iSTr111qqjYjcYb5VpGBIXuCXjGkhcg.wI6fN-jreAAZvdxp64Wd-O0r7iSS-GTbGhcKTN21sKYg.JPEG/KakaoTalk_20261208_165826982.jpg?type=w1600",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "tags": []
     },
     {
@@ -63,7 +63,7 @@
       "title": "[조립컴퓨터]김*영님 (010-****-7879) 출고건",
       "url": "https://cafe.naver.com/f-e/cafes/31248285/articles/7718?boardtype=L&menuid=1&referrerAllArticles=false&page=1",
       "thumbnail": "https://cafeptthumb-phinf.pstatic.net/MjAyNjEyMDhfMTkw/MDAxNzk2NzIzNjE1NDMx.s06zJYmoDAYRNe-VBp25bowsujyo84Jdg4FkgaUHmqkg.lz55g9N7oI7BgmgL_vjQ1Tre670DXx8Prt7d52veWvQg.JPEG/KakaoTalk_20261208_163751854.jpg?type=w1600",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "tags": []
     },
     {
@@ -71,7 +71,7 @@
       "title": "[조립컴퓨터]오*은님 출고건 (010-****-0785)",
       "url": "https://cafe.naver.com/f-e/cafes/31248285/articles/7717?boardtype=L&menuid=1&referrerAllArticles=false&page=1",
       "thumbnail": "https://cafeptthumb-phinf.pstatic.net/MjAyNjEyMDhfMjkw/MDAxNzk2NzIzNTczOTY1.e6e2iTDnVpTiwIrSEGvYnG1rb5n-WpX4p6N4dfeTvqYg.YgWgpzKjZ6jCb0PXvmqBwa7w_168ctfQsHEsPm1rqRcg.JPEG/KakaoTalk_20261208_152522781.jpg?type=w1600",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "tags": []
     },
     {
@@ -79,7 +79,7 @@
       "title": "[조립컴퓨터]김*일님 출고건 (010-****-2701)",
       "url": "https://cafe.naver.com/f-e/cafes/31248285/articles/7716?boardtype=L&menuid=1&referrerAllArticles=false&page=1",
       "thumbnail": "https://cafeptthumb-phinf.pstatic.net/MjAyNjEyMDhfMTQ2/MDAxNzk2NzIzNTM5NDIx.KORJ0GsN3iKj__U_g4n9edXYcbPESUtbC3vIXsEB76cg.6kSB5Pl6ml9i-_nOhSZ9aT--9hwnxahP8aQtZwsEsIsg.JPEG/KakaoTalk_20261208_151313577.jpg?type=w1600",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "tags": []
     },
     {
@@ -87,7 +87,7 @@
       "title": "[조립컴퓨터]에이다솔루션 출고건",
       "url": "https://cafe.naver.com/f-e/cafes/31248285/articles/7715?boardtype=L&menuid=1&referrerAllArticles=false&page=1",
       "thumbnail": "https://cafeptthumb-phinf.pstatic.net/MjAyNjEyMDhfOTkg/MDAxNzk2NzIzNDgzNjcy.8YAYHkpw9W5hnIkFMTyDAga2KMKGL83x5M5iptOTFMsg.QUDowMWUJsOirOrY2PI4MPP5giA5_HXQiHzGn0NtKqIg.JPEG/KakaoTalk_20261208_141905300.jpg?type=w1600",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "tags": []
     },
     {
@@ -95,7 +95,7 @@
       "title": "[조립컴퓨터]장*용님 출고건 (010-****-0170 )",
       "url": "https://cafe.naver.com/f-e/cafes/31248285/articles/7714?boardtype=L&menuid=1&referrerAllArticles=false&page=1",
       "thumbnail": "https://cafeptthumb-phinf.pstatic.net/MjAyNjEyMDhfMjM0/MDAxNzk2NzIzNDQ3NDU4.NVID0OnkeYKqfoYMyVHQ63k35fZDnuyi1PCReJkgrfgg.8WYmVs6gQ09UnkkmdD0TrJxHBxWvh4jwqB2sem0k3EEg.JPEG/KakaoTalk_20261208_120202281.jpg?type=w1600",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "tags": []
     },
     {
@@ -103,15 +103,15 @@
       "title": "[조립컴퓨터]아이테라 출고건",
       "url": "https://cafe.naver.com/f-e/cafes/31248285/articles/7713?boardtype=L&menuid=1&referrerAllArticles=false&page=1",
       "thumbnail": "https://cafeptthumb-phinf.pstatic.net/MjAyNjEyMDhfMTMx/MDAxNzk2NzIzNDExMzIy.3x17eEMtUrDyJ5355QGFf_OrXV83TSp5HIh_yIOpazYg.W6bHYHriJ45woUNSqJv2pZq93J-kCfdxGf03IdARt58g.JPEG/KakaoTalk_20261208_101554093.jpg?type=w1600",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "tags": []
     },
     {
       "id": "14",
       "title": "[조립컴퓨터]김*환님 출고건 (010-****-9993)",
       "url": "https://cafe.naver.com/f-e/cafes/31248285/articles/7712?boardtype=L&menuid=1&referrerAllArticles=false&page=1",
-      "thumbnail": "",
-      "date": "2026-12-09",
+      "thumbnail": "https://cafeptthumb-phinf.pstatic.net/MjAyNjEyMDdfMTYg/MDAxNzk2NjM2ODk0NDEx.D5UXbd0d1dijWxyMMCOnwSPWrj-Lsihf13zW3tUBBeYg.hMqGq6IhcqBPk-_f_BKzH0H69Ti2CM2-k_tRjxGIR5wg.JPEG/KakaoTalk_20261207_184603097.jpg?type=w1600",
+      "date": "2026-12-10",
       "tags": []
     },
     {
@@ -119,7 +119,7 @@
       "title": "[조립컴퓨터]김*준님 출고건 (010-****-1510)",
       "url": "https://cafe.naver.com/f-e/cafes/31248285/articles/7711?boardtype=L&menuid=1&referrerAllArticles=false&page=1",
       "thumbnail": "",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "tags": []
     },
     {
@@ -127,7 +127,7 @@
       "title": "[조립컴퓨터]황*민님 출고건 (010-****-8123)",
       "url": "https://cafe.naver.com/f-e/cafes/31248285/articles/7710?boardtype=L&menuid=1&referrerAllArticles=false&page=1",
       "thumbnail": "",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "tags": []
     },
     {
@@ -135,7 +135,7 @@
       "title": "김*용님 출고건 (010-****-9872)",
       "url": "https://cafe.naver.com/f-e/cafes/31248285/articles/7709?boardtype=L&menuid=1&referrerAllArticles=false&page=1",
       "thumbnail": "",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "tags": []
     },
     {
@@ -143,7 +143,7 @@
       "title": "[조립컴퓨터]류*재님 출고건 (010-****-2620)",
       "url": "https://cafe.naver.com/f-e/cafes/31248285/articles/7708?boardtype=L&menuid=1&referrerAllArticles=false&page=1",
       "thumbnail": "",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "tags": []
     },
     {
@@ -151,7 +151,7 @@
       "title": "[조립컴퓨터]네츄럴웨이 출고건 (010-****-0461)",
       "url": "https://cafe.naver.com/f-e/cafes/31248285/articles/7707?boardtype=L&menuid=1&referrerAllArticles=false&page=1",
       "thumbnail": "",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "tags": []
     },
     {
@@ -159,7 +159,7 @@
       "title": "[조립컴퓨터]정*훈님 출고건 (010-****-5583)",
       "url": "https://cafe.naver.com/f-e/cafes/31248285/articles/7706?boardtype=L&menuid=1&referrerAllArticles=false&page=1",
       "thumbnail": "",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "tags": []
     }
   ]
