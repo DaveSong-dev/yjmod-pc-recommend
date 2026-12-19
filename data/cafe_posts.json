@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T12:30:57.372938+09:00",
+  "last_updated": "2026-12-20T01:33:36.528765+09:00",
   "_note": "이 파일은 crawl_cafe.py에 의해 6시간마다 자동 갱신됩니다.",
   "posts": [
     {
@@ -62,7 +62,7 @@
       "id": "8",
       "title": "[조립컴퓨터]서*영님 출고건 (010-****-2805)",
       "url": "https://cafe.naver.com/f-e/cafes/31248285/articles/7749?boardtype=L&menuid=1&referrerAllArticles=false&page=1",
-      "thumbnail": "",
+      "thumbnail": "https://cafeptthumb-phinf.pstatic.net/MjAyNjEyMThfMjYw/MDAxNzk3NTY4NDU1NzA3.Vmj73quWhIfrq-7nq4inErGzyaiK3UvtXEQz7NTJHVYg.LYbzcNkE2qqfAiuhv6NJIe-TxRcSFB6tin42nqPl_Oog.JPEG/KakaoTalk_20261217_160156839.jpg?type=w1600",
       "date": "2026-12-19",
       "tags": []
     },
@@ -102,7 +102,7 @@
       "id": "13",
       "title": "[조립컴퓨터]이*리님 출고건 (010-****-4138)",
       "url": "https://cafe.naver.com/f-e/cafes/31248285/articles/7744?boardtype=L&menuid=1&referrerAllArticles=false&page=1",
-      "thumbnail": "https://cafeptthumb-phinf.pstatic.net/MjAyNjEyMThfOTQg/MDAxNzk3NTYyODY0NTQw.9qXaO0ir1T4q4-vOI4wtNOcqchhu_U62yOGRUjeMRJ8g.l3X-i7xIZfB6mwEXLKbvLuINN1MNDQt7NCTB7DwovEQg.JPEG/KakaoTalk_20261216_175532147.jpg?type=w1600",
+      "thumbnail": "",
       "date": "2026-12-19",
       "tags": []
     },
