@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T14:42:57.369842+09:00",
+  "last_updated": "2027-01-02T04:34:33.113664+09:00",
   "_note": "이 파일은 crawl_cafe.py에 의해 6시간마다 자동 갱신됩니다.",
   "posts": [
     {
@@ -14,7 +14,7 @@
       "id": "2",
       "title": "댓글수[3]",
       "url": "https://cafe.naver.com/f-e/cafes/31248285/articles/51?boardtype=L&menuid=1&referrerAllArticles=false&page=1&commentFocus=true",
-      "thumbnail": "https://cafeptthumb-phinf.pstatic.net/MjAyNDA3MTZfMTUz/MDAxNzIxMTE3MTEyMTc5.BC8WVF86ldaCUt-m6fT0LjfRszku7b7KVG10EhEe7Bsg.8v0WeV1AdnGSJHkK8qN_EDbjDvFYu8e5W8gb37R9Vxkg.JPEG/%ED%94%84%EB%A6%AC%EB%AF%B8%EC%97%84_%EB%B0%B0%EC%86%A1_%EC%84%9C%EB%B9%84%EC%8A%A4_%EB%B0%9C%EB%A0%89%EC%8A%A4_%281160%29.jpg?type=w1600",
+      "thumbnail": "",
       "date": "2027-01-01",
       "tags": []
     },
@@ -86,7 +86,7 @@
       "id": "11",
       "title": "[조립컴퓨터]인 건축사무소 출고건 (010-****-8146)",
       "url": "https://cafe.naver.com/f-e/cafes/31248285/articles/7789?boardtype=L&menuid=1&referrerAllArticles=false&page=1",
-      "thumbnail": "https://cafeptthumb-phinf.pstatic.net/MjAyNjEyMzFfNTgg/MDAxNzk4NzA4Nzk4Mzc3.7h1T0Ckqs8iXY619pLtycunxrSG_wyJgPUj4rO_riLIg.xuJKOvjYQBiK6xfbQfnfpB81Uvwr0Msl6vIks4jIo00g.JPEG/KakaoTalk_20261230_192214662.jpg?type=w1600",
+      "thumbnail": "",
       "date": "2027-01-01",
       "tags": []
     },
@@ -102,7 +102,7 @@
       "id": "13",
       "title": "[조립컴퓨터]김*윤님 출고건 (010-****-3719)",
       "url": "https://cafe.naver.com/f-e/cafes/31248285/articles/7787?boardtype=L&menuid=1&referrerAllArticles=false&page=1",
-      "thumbnail": "",
+      "thumbnail": "https://cafeptthumb-phinf.pstatic.net/MjAyNjEyMzFfNTgg/MDAxNzk4NzA4NzA2MTg4.LeSEfCI9mYUL0TVw5oDoLZ-_pu6HsFwKHk_4HCqmO0og.vrusiHYkgQsPEgpBEGD7XVA4ZH-m5HUOnqFeen1qeeEg.JPEG/KakaoTalk_20261230_192042277.jpg?type=w1600",
       "date": "2027-01-01",
       "tags": []
     },
@@ -126,7 +126,7 @@
       "id": "16",
       "title": "[조립컴퓨터]전북대 출고건 (010-****-3221)",
       "url": "https://cafe.naver.com/f-e/cafes/31248285/articles/7784?boardtype=L&menuid=1&referrerAllArticles=false&page=1",
-      "thumbnail": "",
+      "thumbnail": "https://cafeptthumb-phinf.pstatic.net/MjAyNjEyMzFfMTAx/MDAxNzk4NzA4NDI0NzY4.hYTwtEcS_z-PewcAez7FmvYBPcbobmeltARQvrvx81gg.fP2TzQnpisL08Rsf7L2lyW4MZFuhaqxxl_ngg4J1U6Ag.JPEG/KakaoTalk_20261229_155532001.jpg?type=w1600",
       "date": "2027-01-01",
       "tags": []
     },
